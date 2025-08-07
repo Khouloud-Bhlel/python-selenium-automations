@@ -1,0 +1,72 @@
+Selenium Python
+
+1) import classe : 
+	- webdriver (Allows you to control the browser)
+ 	- key (Lets you simulate keyboard key presses)
+(from selenium import webdriver
+
+from selenium.webdriver.common.keys import Keys)
+
+2) Create a WebDriver Instance:
+chrome_options = Options()
+driver = webdriver.Chrome(options=chrome_options)
+
+3) Load a Website:
+driver.get("https://www.youtube.com")
+- driver.maximize_window()
+
+4)Interact with the Search Bar:
+	- search_box = driver.find_element(By.NAME, "search_query") --> Finds the search bar element
+ 
+	- search_bar.clear(): clear(): Clears any existing text.
+
+	- search_box.send_keys("never gonna give you up") --> Types the query into the search bar.
+
+	- search_box.send_keys(Keys.RETURN) --> Simulates pressing the Return (Enter) key.
+
+6) time wait :
+wait = WebDriverWait(driver, 10)
+
+7) click to link :
+first_video_link = wait.until(EC.presence_of_element_located((By.CSS_SELECTOR, 'a#video-title')))
+
+first_video_link.click()
+
+8) Close the Browser: driver.close() 
+
+
+others :
+-Selecting an Option from a Dropdown :
+from selenium.webdriver.support.ui import Select
+
+# Locate the dropdown menu by its ID attribute
+dropdown = Select(driver.find_element_by_id("dropdown-menu"))
+
+# Select an option by visible text
+dropdown.select_by_visible_text("Option 1")
+
+# Or select an option by value
+dropdown.select_by_value("option1")
+
+# Or select an option by index (0-based index)
+dropdown.select_by_index(0)
+
+# Create a Select object
+dropdown = Select(dropdown_element)
+
+*****
+date_input: 
+date_input = wait.until(EC.presence_of_element_located((By.CSS_SELECTOR, "input[type='date']")))
+        date_input.click()
+        wait.until(EC.visibility_of(date_input))
+        date_input.send_keys("06192001")
+
+with csv:
+  wait.until(EC.element_to_be_clickable((By.CSS_SELECTOR, "input[type='date']")))
+        date_input = driver.find_element(By.CSS_SELECTOR, "input[type='date']")
+        date_input.send_keys(row_data['birth_date'])
+
+
+
+
+

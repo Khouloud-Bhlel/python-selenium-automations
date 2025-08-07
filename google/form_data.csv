@@ -1,0 +1,16 @@
+first_name,last_name,gender,age,profession,birth_date,status,date,erreur,retry_count
+Khouloud,Ben hlel,Female,24,Software engineer/Mechanical engineer,06192001,success,2025-07-30 08:43:03,,1
+Jane,Smith,Female,28,Mechanical engineer,07121987,success,2025-07-30 08:43:10,,1
+Alice,Johnson,Female,35,Software engineer,06191987,success,2025-07-30 08:43:16,,1
+Robert,Brown,Male,40,None of the above,06192001,success,2025-07-30 08:43:23,,1
+Emily,Davis,Female,22,None of the above,06191987,success,2025-07-30 08:43:29,,1
+Michael,Wilson,Male,50,Software engineer,06191987,success,2025-07-30 08:43:35,,1
+Sophia,Martinez,Female,27,Mechanical engineer,06271995,success,2025-07-30 08:43:42,,1
+James,Garcia,Male,33,Software engineer,06301990,success,2025-07-30 08:43:48,,1
+Olivia,Anderson,Female,29,None of the above,07011993,success,2025-07-30 08:43:55,,1
+William,Thomas,Male,45,Software engineer,07041978,success,2025-07-30 08:44:02,,1
+Emma,Taylor,Female,26,Software engineer,07071996,success,2025-07-30 08:44:08,,1
+Benjamin,Moore,Male,38,Mechanical engineer,07101985,success,2025-07-30 08:44:15,,1
+Charlotte,Jackson,Female,31,None of the above,07131992,success,2025-07-30 08:44:21,,1
+Alexander,White,Male,42,Software engineer,07161981,success,2025-07-30 08:44:28,,1
+John,Doe,Male,30,Software engineer,07191991,success,2025-07-30 08:44:34,,1

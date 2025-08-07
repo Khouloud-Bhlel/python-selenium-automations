@@ -1,0 +1,572 @@
+2025-07-24 12:28:33,ERROR,Khouloud,Ben hlel,Error on page 1
+2025-07-24 12:28:59,ERROR,Khouloud,Ben hlel,"Unexpected error: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=138.0.7204.102)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff7067de935+77845]
+	GetHandleVerifier [0x0x7ff7067de990+77936]
+	(No symbol) [0x0x7ff706599cda]
+	(No symbol) [0x0x7ff7065721a1]
+	(No symbol) [0x0x7ff70661fc6e]
+	(No symbol) [0x0x7ff706640432]
+	(No symbol) [0x0x7ff7066186a3]
+	(No symbol) [0x0x7ff7065e1791]
+	(No symbol) [0x0x7ff7065e2523]
+	GetHandleVerifier [0x0x7ff706ab684d+3059501]
+	GetHandleVerifier [0x0x7ff706ab0c0d+3035885]
+	GetHandleVerifier [0x0x7ff706ad0400+3164896]
+	GetHandleVerifier [0x0x7ff7067f8c3e+185118]
+	GetHandleVerifier [0x0x7ff70680054f+216111]
+	GetHandleVerifier [0x0x7ff7067e72e4+113092]
+	GetHandleVerifier [0x0x7ff7067e7499+113529]
+	GetHandleVerifier [0x0x7ff7067ce298+10616]
+	BaseThreadInitThunk [0x0x7ff8b73de8d7+23]
+	RtlUserThreadStart [0x0x7ff8b8cfc34c+44]
+"
+2025-07-24 12:29:32,ERROR,Khouloud,Ben hlel,"Unexpected error: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=138.0.7204.102)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff7067de935+77845]
+	GetHandleVerifier [0x0x7ff7067de990+77936]
+	(No symbol) [0x0x7ff706599cda]
+	(No symbol) [0x0x7ff7065721a1]
+	(No symbol) [0x0x7ff70661fc6e]
+	(No symbol) [0x0x7ff706640432]
+	(No symbol) [0x0x7ff7066186a3]
+	(No symbol) [0x0x7ff7065e1791]
+	(No symbol) [0x0x7ff7065e2523]
+	GetHandleVerifier [0x0x7ff706ab684d+3059501]
+	GetHandleVerifier [0x0x7ff706ab0c0d+3035885]
+	GetHandleVerifier [0x0x7ff706ad0400+3164896]
+	GetHandleVerifier [0x0x7ff7067f8c3e+185118]
+	GetHandleVerifier [0x0x7ff70680054f+216111]
+	GetHandleVerifier [0x0x7ff7067e72e4+113092]
+	GetHandleVerifier [0x0x7ff7067e7499+113529]
+	GetHandleVerifier [0x0x7ff7067ce298+10616]
+	BaseThreadInitThunk [0x0x7ff8b73de8d7+23]
+	RtlUserThreadStart [0x0x7ff8b8cfc34c+44]
+"
+2025-07-24 12:29:45,ERROR,Khouloud,Ben hlel,Error on page 2
+2025-07-24 12:29:59,ERROR,Khouloud,Ben hlel,"Unexpected error: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=138.0.7204.102)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff7067de935+77845]
+	GetHandleVerifier [0x0x7ff7067de990+77936]
+	(No symbol) [0x0x7ff706599cda]
+	(No symbol) [0x0x7ff7065721a1]
+	(No symbol) [0x0x7ff70661fc6e]
+	(No symbol) [0x0x7ff706640432]
+	(No symbol) [0x0x7ff7066186a3]
+	(No symbol) [0x0x7ff7065e1791]
+	(No symbol) [0x0x7ff7065e2523]
+	GetHandleVerifier [0x0x7ff706ab684d+3059501]
+	GetHandleVerifier [0x0x7ff706ab0c0d+3035885]
+	GetHandleVerifier [0x0x7ff706ad0400+3164896]
+	GetHandleVerifier [0x0x7ff7067f8c3e+185118]
+	GetHandleVerifier [0x0x7ff70680054f+216111]
+	GetHandleVerifier [0x0x7ff7067e72e4+113092]
+	GetHandleVerifier [0x0x7ff7067e7499+113529]
+	GetHandleVerifier [0x0x7ff7067ce298+10616]
+	BaseThreadInitThunk [0x0x7ff8b73de8d7+23]
+	RtlUserThreadStart [0x0x7ff8b8cfc34c+44]
+"
+2025-07-24 12:30:13,ERROR,Khouloud,Ben hlel,Error on page 1
+2025-07-24 12:33:51,ERROR,Khouloud,Ben hlel,"Unexpected error: Message: 
+Stacktrace:
+	GetHandleVerifier [0x0x7ff7067de935+77845]
+	GetHandleVerifier [0x0x7ff7067de990+77936]
+	(No symbol) [0x0x7ff706599cda]
+	(No symbol) [0x0x7ff7065f06aa]
+	(No symbol) [0x0x7ff7065f095c]
+	(No symbol) [0x0x7ff706643d07]
+	(No symbol) [0x0x7ff70661890f]
+	(No symbol) [0x0x7ff706640b07]
+	(No symbol) [0x0x7ff7066186a3]
+	(No symbol) [0x0x7ff7065e1791]
+	(No symbol) [0x0x7ff7065e2523]
+	GetHandleVerifier [0x0x7ff706ab684d+3059501]
+	GetHandleVerifier [0x0x7ff706ab0c0d+3035885]
+	GetHandleVerifier [0x0x7ff706ad0400+3164896]
+	GetHandleVerifier [0x0x7ff7067f8c3e+185118]
+	GetHandleVerifier [0x0x7ff70680054f+216111]
+	GetHandleVerifier [0x0x7ff7067e72e4+113092]
+	GetHandleVerifier [0x0x7ff7067e7499+113529]
+	GetHandleVerifier [0x0x7ff7067ce298+10616]
+	BaseThreadInitThunk [0x0x7ff8b73de8d7+23]
+	RtlUserThreadStart [0x0x7ff8b8cfc34c+44]
+"
+2025-07-24 12:39:12,ERROR,Khouloud,Ben hlel,Error on page 1
+2025-07-24 12:39:30,ERROR,Khouloud,Ben hlel,"Unexpected error: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=138.0.7204.102)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff7067de935+77845]
+	GetHandleVerifier [0x0x7ff7067de990+77936]
+	(No symbol) [0x0x7ff706599cda]
+	(No symbol) [0x0x7ff7065721a1]
+	(No symbol) [0x0x7ff70661fc6e]
+	(No symbol) [0x0x7ff706640432]
+	(No symbol) [0x0x7ff7066186a3]
+	(No symbol) [0x0x7ff7065e1791]
+	(No symbol) [0x0x7ff7065e2523]
+	GetHandleVerifier [0x0x7ff706ab684d+3059501]
+	GetHandleVerifier [0x0x7ff706ab0c0d+3035885]
+	GetHandleVerifier [0x0x7ff706ad0400+3164896]
+	GetHandleVerifier [0x0x7ff7067f8c3e+185118]
+	GetHandleVerifier [0x0x7ff70680054f+216111]
+	GetHandleVerifier [0x0x7ff7067e72e4+113092]
+	GetHandleVerifier [0x0x7ff7067e7499+113529]
+	GetHandleVerifier [0x0x7ff7067ce298+10616]
+	BaseThreadInitThunk [0x0x7ff8b73de8d7+23]
+	RtlUserThreadStart [0x0x7ff8b8cfc34c+44]
+"
+2025-07-24 12:40:30,ERROR,Khouloud,Ben hlel,"Unexpected error: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=138.0.7204.102)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff7067de935+77845]
+	GetHandleVerifier [0x0x7ff7067de990+77936]
+	(No symbol) [0x0x7ff706599cda]
+	(No symbol) [0x0x7ff7065721a1]
+	(No symbol) [0x0x7ff70661fc6e]
+	(No symbol) [0x0x7ff706640432]
+	(No symbol) [0x0x7ff7066186a3]
+	(No symbol) [0x0x7ff7065e1791]
+	(No symbol) [0x0x7ff7065e2523]
+	GetHandleVerifier [0x0x7ff706ab684d+3059501]
+	GetHandleVerifier [0x0x7ff706ab0c0d+3035885]
+	GetHandleVerifier [0x0x7ff706ad0400+3164896]
+	GetHandleVerifier [0x0x7ff7067f8c3e+185118]
+	GetHandleVerifier [0x0x7ff70680054f+216111]
+	GetHandleVerifier [0x0x7ff7067e72e4+113092]
+	GetHandleVerifier [0x0x7ff7067e7499+113529]
+	GetHandleVerifier [0x0x7ff7067ce298+10616]
+	BaseThreadInitThunk [0x0x7ff8b73de8d7+23]
+	RtlUserThreadStart [0x0x7ff8b8cfc34c+44]
+"
+2025-07-24 12:41:22,ERROR,Khouloud,Ben hlel,Error on page 1
+2025-07-24 12:41:57,ERROR,Khouloud,Ben hlel,"Unexpected error: Message: 
+Stacktrace:
+	GetHandleVerifier [0x0x7ff7067de935+77845]
+	GetHandleVerifier [0x0x7ff7067de990+77936]
+	(No symbol) [0x0x7ff706599cda]
+	(No symbol) [0x0x7ff7065f06aa]
+	(No symbol) [0x0x7ff7065f095c]
+	(No symbol) [0x0x7ff706643d07]
+	(No symbol) [0x0x7ff70661890f]
+	(No symbol) [0x0x7ff706640b07]
+	(No symbol) [0x0x7ff7066186a3]
+	(No symbol) [0x0x7ff7065e1791]
+	(No symbol) [0x0x7ff7065e2523]
+	GetHandleVerifier [0x0x7ff706ab684d+3059501]
+	GetHandleVerifier [0x0x7ff706ab0c0d+3035885]
+	GetHandleVerifier [0x0x7ff706ad0400+3164896]
+	GetHandleVerifier [0x0x7ff7067f8c3e+185118]
+	GetHandleVerifier [0x0x7ff70680054f+216111]
+	GetHandleVerifier [0x0x7ff7067e72e4+113092]
+	GetHandleVerifier [0x0x7ff7067e7499+113529]
+	GetHandleVerifier [0x0x7ff7067ce298+10616]
+	BaseThreadInitThunk [0x0x7ff8b73de8d7+23]
+	RtlUserThreadStart [0x0x7ff8b8cfc34c+44]
+"
+2025-07-24 13:04:11,ERROR,Khouloud,Ben hlel,"Unexpected error: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=138.0.7204.102)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff7067de935+77845]
+	GetHandleVerifier [0x0x7ff7067de990+77936]
+	(No symbol) [0x0x7ff706599cda]
+	(No symbol) [0x0x7ff7065721a1]
+	(No symbol) [0x0x7ff70661fc6e]
+	(No symbol) [0x0x7ff706640432]
+	(No symbol) [0x0x7ff7066186a3]
+	(No symbol) [0x0x7ff7065e1791]
+	(No symbol) [0x0x7ff7065e2523]
+	GetHandleVerifier [0x0x7ff706ab684d+3059501]
+	GetHandleVerifier [0x0x7ff706ab0c0d+3035885]
+	GetHandleVerifier [0x0x7ff706ad0400+3164896]
+	GetHandleVerifier [0x0x7ff7067f8c3e+185118]
+	GetHandleVerifier [0x0x7ff70680054f+216111]
+	GetHandleVerifier [0x0x7ff7067e72e4+113092]
+	GetHandleVerifier [0x0x7ff7067e7499+113529]
+	GetHandleVerifier [0x0x7ff7067ce298+10616]
+	BaseThreadInitThunk [0x0x7ff8b73de8d7+23]
+	RtlUserThreadStart [0x0x7ff8b8cfc34c+44]
+"
+2025-07-24 13:04:41,ERROR,Khouloud,Ben hlel,"Unexpected error: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=138.0.7204.102)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff7067de935+77845]
+	GetHandleVerifier [0x0x7ff7067de990+77936]
+	(No symbol) [0x0x7ff706599cda]
+	(No symbol) [0x0x7ff7065721a1]
+	(No symbol) [0x0x7ff70661fc6e]
+	(No symbol) [0x0x7ff706640432]
+	(No symbol) [0x0x7ff7066186a3]
+	(No symbol) [0x0x7ff7065e1791]
+	(No symbol) [0x0x7ff7065e2523]
+	GetHandleVerifier [0x0x7ff706ab684d+3059501]
+	GetHandleVerifier [0x0x7ff706ab0c0d+3035885]
+	GetHandleVerifier [0x0x7ff706ad0400+3164896]
+	GetHandleVerifier [0x0x7ff7067f8c3e+185118]
+	GetHandleVerifier [0x0x7ff70680054f+216111]
+	GetHandleVerifier [0x0x7ff7067e72e4+113092]
+	GetHandleVerifier [0x0x7ff7067e7499+113529]
+	GetHandleVerifier [0x0x7ff7067ce298+10616]
+	BaseThreadInitThunk [0x0x7ff8b73de8d7+23]
+	RtlUserThreadStart [0x0x7ff8b8cfc34c+44]
+"
+2025-07-24 13:06:56,ERROR,Khouloud,Ben hlel,"Unexpected error: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=138.0.7204.102)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff7067de935+77845]
+	GetHandleVerifier [0x0x7ff7067de990+77936]
+	(No symbol) [0x0x7ff706599cda]
+	(No symbol) [0x0x7ff7065721a1]
+	(No symbol) [0x0x7ff70661fc6e]
+	(No symbol) [0x0x7ff706640432]
+	(No symbol) [0x0x7ff7066186a3]
+	(No symbol) [0x0x7ff7065e1791]
+	(No symbol) [0x0x7ff7065e2523]
+	GetHandleVerifier [0x0x7ff706ab684d+3059501]
+	GetHandleVerifier [0x0x7ff706ab0c0d+3035885]
+	GetHandleVerifier [0x0x7ff706ad0400+3164896]
+	GetHandleVerifier [0x0x7ff7067f8c3e+185118]
+	GetHandleVerifier [0x0x7ff70680054f+216111]
+	GetHandleVerifier [0x0x7ff7067e72e4+113092]
+	GetHandleVerifier [0x0x7ff7067e7499+113529]
+	GetHandleVerifier [0x0x7ff7067ce298+10616]
+	BaseThreadInitThunk [0x0x7ff8b73de8d7+23]
+	RtlUserThreadStart [0x0x7ff8b8cfc34c+44]
+"
+2025-07-24 13:07:42,ERROR,Khouloud,Ben hlel,"Unexpected error: Message: 
+Stacktrace:
+	GetHandleVerifier [0x0x7ff7067de935+77845]
+	GetHandleVerifier [0x0x7ff7067de990+77936]
+	(No symbol) [0x0x7ff706599cda]
+	(No symbol) [0x0x7ff7065f06aa]
+	(No symbol) [0x0x7ff7065f095c]
+	(No symbol) [0x0x7ff706643d07]
+	(No symbol) [0x0x7ff70661890f]
+	(No symbol) [0x0x7ff706640b07]
+	(No symbol) [0x0x7ff7066186a3]
+	(No symbol) [0x0x7ff7065e1791]
+	(No symbol) [0x0x7ff7065e2523]
+	GetHandleVerifier [0x0x7ff706ab684d+3059501]
+	GetHandleVerifier [0x0x7ff706ab0c0d+3035885]
+	GetHandleVerifier [0x0x7ff706ad0400+3164896]
+	GetHandleVerifier [0x0x7ff7067f8c3e+185118]
+	GetHandleVerifier [0x0x7ff70680054f+216111]
+	GetHandleVerifier [0x0x7ff7067e72e4+113092]
+	GetHandleVerifier [0x0x7ff7067e7499+113529]
+	GetHandleVerifier [0x0x7ff7067ce298+10616]
+	BaseThreadInitThunk [0x0x7ff8b73de8d7+23]
+	RtlUserThreadStart [0x0x7ff8b8cfc34c+44]
+"
+2025-07-24 13:10:15,ERROR,Khouloud,Ben hlel,"Unexpected error: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=138.0.7204.102)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff7067de935+77845]
+	GetHandleVerifier [0x0x7ff7067de990+77936]
+	(No symbol) [0x0x7ff706599cda]
+	(No symbol) [0x0x7ff7065721a1]
+	(No symbol) [0x0x7ff70661fc6e]
+	(No symbol) [0x0x7ff706640432]
+	(No symbol) [0x0x7ff7066186a3]
+	(No symbol) [0x0x7ff7065e1791]
+	(No symbol) [0x0x7ff7065e2523]
+	GetHandleVerifier [0x0x7ff706ab684d+3059501]
+	GetHandleVerifier [0x0x7ff706ab0c0d+3035885]
+	GetHandleVerifier [0x0x7ff706ad0400+3164896]
+	GetHandleVerifier [0x0x7ff7067f8c3e+185118]
+	GetHandleVerifier [0x0x7ff70680054f+216111]
+	GetHandleVerifier [0x0x7ff7067e72e4+113092]
+	GetHandleVerifier [0x0x7ff7067e7499+113529]
+	GetHandleVerifier [0x0x7ff7067ce298+10616]
+	BaseThreadInitThunk [0x0x7ff8b73de8d7+23]
+	RtlUserThreadStart [0x0x7ff8b8cfc34c+44]
+"
+2025-07-24 13:11:20,ERROR,Khouloud,Ben hlel,Error on page 1
+2025-07-24 13:11:39,ERROR,Khouloud,Ben hlel,"Unexpected error: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=138.0.7204.102)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff7067de935+77845]
+	GetHandleVerifier [0x0x7ff7067de990+77936]
+	(No symbol) [0x0x7ff706599cda]
+	(No symbol) [0x0x7ff7065721a1]
+	(No symbol) [0x0x7ff70661fc6e]
+	(No symbol) [0x0x7ff706640432]
+	(No symbol) [0x0x7ff7066186a3]
+	(No symbol) [0x0x7ff7065e1791]
+	(No symbol) [0x0x7ff7065e2523]
+	GetHandleVerifier [0x0x7ff706ab684d+3059501]
+	GetHandleVerifier [0x0x7ff706ab0c0d+3035885]
+	GetHandleVerifier [0x0x7ff706ad0400+3164896]
+	GetHandleVerifier [0x0x7ff7067f8c3e+185118]
+	GetHandleVerifier [0x0x7ff70680054f+216111]
+	GetHandleVerifier [0x0x7ff7067e72e4+113092]
+	GetHandleVerifier [0x0x7ff7067e7499+113529]
+	GetHandleVerifier [0x0x7ff7067ce298+10616]
+	BaseThreadInitThunk [0x0x7ff8b73de8d7+23]
+	RtlUserThreadStart [0x0x7ff8b8cfc34c+44]
+"
+2025-07-24 13:12:27,ERROR,Khouloud,Ben hlel,Error on page 1
+2025-07-24 13:12:35,ERROR,Khouloud,Ben hlel,Error on page 1
+2025-07-24 13:12:49,ERROR,Khouloud,Ben hlel,Error on page 1
+2025-07-24 13:13:51,ERROR,Khouloud,Ben hlel,"Unexpected error: Message: 
+Stacktrace:
+	GetHandleVerifier [0x0x7ff7067de935+77845]
+	GetHandleVerifier [0x0x7ff7067de990+77936]
+	(No symbol) [0x0x7ff706599cda]
+	(No symbol) [0x0x7ff7065f06aa]
+	(No symbol) [0x0x7ff7065f095c]
+	(No symbol) [0x0x7ff706643d07]
+	(No symbol) [0x0x7ff70661890f]
+	(No symbol) [0x0x7ff706640b07]
+	(No symbol) [0x0x7ff7066186a3]
+	(No symbol) [0x0x7ff7065e1791]
+	(No symbol) [0x0x7ff7065e2523]
+	GetHandleVerifier [0x0x7ff706ab684d+3059501]
+	GetHandleVerifier [0x0x7ff706ab0c0d+3035885]
+	GetHandleVerifier [0x0x7ff706ad0400+3164896]
+	GetHandleVerifier [0x0x7ff7067f8c3e+185118]
+	GetHandleVerifier [0x0x7ff70680054f+216111]
+	GetHandleVerifier [0x0x7ff7067e72e4+113092]
+	GetHandleVerifier [0x0x7ff7067e7499+113529]
+	GetHandleVerifier [0x0x7ff7067ce298+10616]
+	BaseThreadInitThunk [0x0x7ff8b73de8d7+23]
+	RtlUserThreadStart [0x0x7ff8b8cfc34c+44]
+"
+2025-07-24 13:18:22,ERROR,Khouloud,Ben hlel,"Unexpected error: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=138.0.7204.102)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff7067de935+77845]
+	GetHandleVerifier [0x0x7ff7067de990+77936]
+	(No symbol) [0x0x7ff706599cda]
+	(No symbol) [0x0x7ff7065721a1]
+	(No symbol) [0x0x7ff70661fc6e]
+	(No symbol) [0x0x7ff706640432]
+	(No symbol) [0x0x7ff7066186a3]
+	(No symbol) [0x0x7ff7065e1791]
+	(No symbol) [0x0x7ff7065e2523]
+	GetHandleVerifier [0x0x7ff706ab684d+3059501]
+	GetHandleVerifier [0x0x7ff706ab0c0d+3035885]
+	GetHandleVerifier [0x0x7ff706ad0400+3164896]
+	GetHandleVerifier [0x0x7ff7067f8c3e+185118]
+	GetHandleVerifier [0x0x7ff70680054f+216111]
+	GetHandleVerifier [0x0x7ff7067e72e4+113092]
+	GetHandleVerifier [0x0x7ff7067e7499+113529]
+	GetHandleVerifier [0x0x7ff7067ce298+10616]
+	BaseThreadInitThunk [0x0x7ff8b73de8d7+23]
+	RtlUserThreadStart [0x0x7ff8b8cfc34c+44]
+"
+2025-07-24 13:19:10,ERROR,Khouloud,Ben hlel,"Unexpected error: Message: 
+Stacktrace:
+	GetHandleVerifier [0x0x7ff7067de935+77845]
+	GetHandleVerifier [0x0x7ff7067de990+77936]
+	(No symbol) [0x0x7ff706599cda]
+	(No symbol) [0x0x7ff7065f06aa]
+	(No symbol) [0x0x7ff7065f095c]
+	(No symbol) [0x0x7ff706643d07]
+	(No symbol) [0x0x7ff70661890f]
+	(No symbol) [0x0x7ff706640b07]
+	(No symbol) [0x0x7ff7066186a3]
+	(No symbol) [0x0x7ff7065e1791]
+	(No symbol) [0x0x7ff7065e2523]
+	GetHandleVerifier [0x0x7ff706ab684d+3059501]
+	GetHandleVerifier [0x0x7ff706ab0c0d+3035885]
+	GetHandleVerifier [0x0x7ff706ad0400+3164896]
+	GetHandleVerifier [0x0x7ff7067f8c3e+185118]
+	GetHandleVerifier [0x0x7ff70680054f+216111]
+	GetHandleVerifier [0x0x7ff7067e72e4+113092]
+	GetHandleVerifier [0x0x7ff7067e7499+113529]
+	GetHandleVerifier [0x0x7ff7067ce298+10616]
+	BaseThreadInitThunk [0x0x7ff8b73de8d7+23]
+	RtlUserThreadStart [0x0x7ff8b8cfc34c+44]
+"
+2025-07-24 13:22:51,ERROR,Khouloud,Ben hlel,Error on page 2
+2025-07-24 13:23:44,ERROR,Khouloud,Ben hlel,Error on page 2
+2025-07-24 13:24:30,ERROR,Khouloud,Ben hlel,Error on page 1
+2025-07-24 13:25:36,ERROR,Khouloud,Ben hlel,Error on page 1
+2025-07-24 13:25:48,ERROR,Khouloud,Ben hlel,Error on page 2
+2025-07-24 13:26:30,ERROR,Khouloud,Ben hlel,Unexpected error: fill_page_two() takes 0 positional arguments but 3 were given
+2025-07-24 13:27:27,ERROR,Khouloud,Ben hlel,"Unexpected error: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=138.0.7204.102)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff7067de935+77845]
+	GetHandleVerifier [0x0x7ff7067de990+77936]
+	(No symbol) [0x0x7ff706599cda]
+	(No symbol) [0x0x7ff7065721a1]
+	(No symbol) [0x0x7ff70661fc6e]
+	(No symbol) [0x0x7ff706640432]
+	(No symbol) [0x0x7ff7066186a3]
+	(No symbol) [0x0x7ff7065e1791]
+	(No symbol) [0x0x7ff7065e2523]
+	GetHandleVerifier [0x0x7ff706ab684d+3059501]
+	GetHandleVerifier [0x0x7ff706ab0c0d+3035885]
+	GetHandleVerifier [0x0x7ff706ad0400+3164896]
+	GetHandleVerifier [0x0x7ff7067f8c3e+185118]
+	GetHandleVerifier [0x0x7ff70680054f+216111]
+	GetHandleVerifier [0x0x7ff7067e72e4+113092]
+	GetHandleVerifier [0x0x7ff7067e7499+113529]
+	GetHandleVerifier [0x0x7ff7067ce298+10616]
+	BaseThreadInitThunk [0x0x7ff8b73de8d7+23]
+	RtlUserThreadStart [0x0x7ff8b8cfc34c+44]
+"
+2025-07-24 13:29:18,ERROR,Khouloud,Ben hlel,"Unexpected error: Message: 
+Stacktrace:
+	GetHandleVerifier [0x0x7ff7067de935+77845]
+	GetHandleVerifier [0x0x7ff7067de990+77936]
+	(No symbol) [0x0x7ff706599cda]
+	(No symbol) [0x0x7ff7065f06aa]
+	(No symbol) [0x0x7ff7065f095c]
+	(No symbol) [0x0x7ff706643d07]
+	(No symbol) [0x0x7ff70661890f]
+	(No symbol) [0x0x7ff706640b07]
+	(No symbol) [0x0x7ff7066186a3]
+	(No symbol) [0x0x7ff7065e1791]
+	(No symbol) [0x0x7ff7065e2523]
+	GetHandleVerifier [0x0x7ff706ab684d+3059501]
+	GetHandleVerifier [0x0x7ff706ab0c0d+3035885]
+	GetHandleVerifier [0x0x7ff706ad0400+3164896]
+	GetHandleVerifier [0x0x7ff7067f8c3e+185118]
+	GetHandleVerifier [0x0x7ff70680054f+216111]
+	GetHandleVerifier [0x0x7ff7067e72e4+113092]
+	GetHandleVerifier [0x0x7ff7067e7499+113529]
+	GetHandleVerifier [0x0x7ff7067ce298+10616]
+	BaseThreadInitThunk [0x0x7ff8b73de8d7+23]
+	RtlUserThreadStart [0x0x7ff8b8cfc34c+44]
+"
+2025-07-24 13:31:27,SUCCESS,Khouloud,Ben hlel,
+2025-07-24 13:34:38,ERROR,Khouloud,Ben hlel,"Unexpected error: Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=138.0.7204.102); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff7067de935+77845]
+	GetHandleVerifier [0x0x7ff7067de990+77936]
+	(No symbol) [0x0x7ff706599cda]
+	(No symbol) [0x0x7ff706585f35]
+	(No symbol) [0x0x7ff7065aaabe]
+	(No symbol) [0x0x7ff70661feb5]
+	(No symbol) [0x0x7ff706640432]
+	(No symbol) [0x0x7ff7066186a3]
+	(No symbol) [0x0x7ff7065e1791]
+	(No symbol) [0x0x7ff7065e2523]
+	GetHandleVerifier [0x0x7ff706ab684d+3059501]
+	GetHandleVerifier [0x0x7ff706ab0c0d+3035885]
+	GetHandleVerifier [0x0x7ff706ad0400+3164896]
+	GetHandleVerifier [0x0x7ff7067f8c3e+185118]
+	GetHandleVerifier [0x0x7ff70680054f+216111]
+	GetHandleVerifier [0x0x7ff7067e72e4+113092]
+	GetHandleVerifier [0x0x7ff7067e7499+113529]
+	GetHandleVerifier [0x0x7ff7067ce298+10616]
+	BaseThreadInitThunk [0x0x7ff8b73de8d7+23]
+	RtlUserThreadStart [0x0x7ff8b8cfc34c+44]
+"
+2025-07-24 13:43:21,ERROR,Khouloud,Ben hlel,"Unexpected error: Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=138.0.7204.102); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff7067de935+77845]
+	GetHandleVerifier [0x0x7ff7067de990+77936]
+	(No symbol) [0x0x7ff706599cda]
+	(No symbol) [0x0x7ff706585f35]
+	(No symbol) [0x0x7ff7065aaabe]
+	(No symbol) [0x0x7ff70661feb5]
+	(No symbol) [0x0x7ff706640432]
+	(No symbol) [0x0x7ff7066186a3]
+	(No symbol) [0x0x7ff7065e1791]
+	(No symbol) [0x0x7ff7065e2523]
+	GetHandleVerifier [0x0x7ff706ab684d+3059501]
+	GetHandleVerifier [0x0x7ff706ab0c0d+3035885]
+	GetHandleVerifier [0x0x7ff706ad0400+3164896]
+	GetHandleVerifier [0x0x7ff7067f8c3e+185118]
+	GetHandleVerifier [0x0x7ff70680054f+216111]
+	GetHandleVerifier [0x0x7ff7067e72e4+113092]
+	GetHandleVerifier [0x0x7ff7067e7499+113529]
+	GetHandleVerifier [0x0x7ff7067ce298+10616]
+	BaseThreadInitThunk [0x0x7ff8b73de8d7+23]
+	RtlUserThreadStart [0x0x7ff8b8cfc34c+44]
+"
+2025-07-24 13:53:19,ERROR,Khouloud,Ben hlel,"Unexpected error: Message: 
+Stacktrace:
+	GetHandleVerifier [0x0x7ff7067de935+77845]
+	GetHandleVerifier [0x0x7ff7067de990+77936]
+	(No symbol) [0x0x7ff706599cda]
+	(No symbol) [0x0x7ff7065f06aa]
+	(No symbol) [0x0x7ff7065f095c]
+	(No symbol) [0x0x7ff706643d07]
+	(No symbol) [0x0x7ff70661890f]
+	(No symbol) [0x0x7ff706640b07]
+	(No symbol) [0x0x7ff7066186a3]
+	(No symbol) [0x0x7ff7065e1791]
+	(No symbol) [0x0x7ff7065e2523]
+	GetHandleVerifier [0x0x7ff706ab684d+3059501]
+	GetHandleVerifier [0x0x7ff706ab0c0d+3035885]
+	GetHandleVerifier [0x0x7ff706ad0400+3164896]
+	GetHandleVerifier [0x0x7ff7067f8c3e+185118]
+	GetHandleVerifier [0x0x7ff70680054f+216111]
+	GetHandleVerifier [0x0x7ff7067e72e4+113092]
+	GetHandleVerifier [0x0x7ff7067e7499+113529]
+	GetHandleVerifier [0x0x7ff7067ce298+10616]
+	BaseThreadInitThunk [0x0x7ff8b73de8d7+23]
+	RtlUserThreadStart [0x0x7ff8b8cfc34c+44]
+"
+2025-07-24 14:27:55,ERROR,Khouloud,Ben hlel,"Unexpected error: Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=138.0.7204.102); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff7067de935+77845]
+	GetHandleVerifier [0x0x7ff7067de990+77936]
+	(No symbol) [0x0x7ff706599cda]
+	(No symbol) [0x0x7ff706585f35]
+	(No symbol) [0x0x7ff7065aaabe]
+	(No symbol) [0x0x7ff70661feb5]
+	(No symbol) [0x0x7ff706640432]
+	(No symbol) [0x0x7ff7066186a3]
+	(No symbol) [0x0x7ff7065e1791]
+	(No symbol) [0x0x7ff7065e2523]
+	GetHandleVerifier [0x0x7ff706ab684d+3059501]
+	GetHandleVerifier [0x0x7ff706ab0c0d+3035885]
+	GetHandleVerifier [0x0x7ff706ad0400+3164896]
+	GetHandleVerifier [0x0x7ff7067f8c3e+185118]
+	GetHandleVerifier [0x0x7ff70680054f+216111]
+	GetHandleVerifier [0x0x7ff7067e72e4+113092]
+	GetHandleVerifier [0x0x7ff7067e7499+113529]
+	GetHandleVerifier [0x0x7ff7067ce298+10616]
+	BaseThreadInitThunk [0x0x7ff8b73de8d7+23]
+	RtlUserThreadStart [0x0x7ff8b8cfc34c+44]
+"
+2025-07-24 14:30:03,ERROR,Khouloud,Ben hlel,"Unexpected error: Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=138.0.7204.102); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff7067de935+77845]
+	GetHandleVerifier [0x0x7ff7067de990+77936]
+	(No symbol) [0x0x7ff706599cda]
+	(No symbol) [0x0x7ff706585f35]
+	(No symbol) [0x0x7ff7065aaabe]
+	(No symbol) [0x0x7ff70661feb5]
+	(No symbol) [0x0x7ff706640432]
+	(No symbol) [0x0x7ff7066186a3]
+	(No symbol) [0x0x7ff7065e1791]
+	(No symbol) [0x0x7ff7065e2523]
+	GetHandleVerifier [0x0x7ff706ab684d+3059501]
+	GetHandleVerifier [0x0x7ff706ab0c0d+3035885]
+	GetHandleVerifier [0x0x7ff706ad0400+3164896]
+	GetHandleVerifier [0x0x7ff7067f8c3e+185118]
+	GetHandleVerifier [0x0x7ff70680054f+216111]
+	GetHandleVerifier [0x0x7ff7067e72e4+113092]
+	GetHandleVerifier [0x0x7ff7067e7499+113529]
+	GetHandleVerifier [0x0x7ff7067ce298+10616]
+	BaseThreadInitThunk [0x0x7ff8b73de8d7+23]
+	RtlUserThreadStart [0x0x7ff8b8cfc34c+44]
+"
